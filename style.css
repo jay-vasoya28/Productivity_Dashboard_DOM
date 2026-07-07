@@ -1,0 +1,772 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 62.5%;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+}
+
+/* *************** DashBoard *************** */
+
+main #dashboard{
+    height: 100%;
+    width: 100%;
+    display: flex;      /* flex */
+    flex-direction: column;
+    position: relative;
+    justify-content: space-between;
+}
+
+main #dashboard nav{
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #9A9B9B;
+}
+
+main #dashboard nav h1{
+    font-size: 3rem;
+}
+
+main #dashboard nav #mode-icon{
+    padding: 0.6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 50%;
+}
+
+main #dashboard nav #mode-icon i{
+    font-size: 2rem;
+}
+
+main #dashboard .main-dashboard{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* height: calc(100% - 5rem); */
+    width: 100%;
+    padding: 0 1rem;
+    /* background-color: aqua; */
+}
+
+main #dashboard .main-dashboard #weather{
+    padding: 4rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #9a9b9b85;
+    border-radius: 2rem;
+    border: 1px solid #cecece;
+    gap: 15rem;
+    backdrop-filter: blur(0.5rem);
+}
+
+main #dashboard .main-dashboard #weather .weather-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8rem;
+}
+
+main #dashboard .main-dashboard #weather .weather-left .weather-left1{
+    display: flex;
+    flex-direction: column;
+}
+
+main #dashboard .main-dashboard #weather .weather-left .weather-left1 h3{
+    font-size: 3rem;
+}
+
+main #dashboard .main-dashboard #weather .weather-left .weather-left1 h1{
+    font-size: 6rem;
+}
+
+main #dashboard .main-dashboard #weather .weather-left .weather-left2 h3{
+    font-size: 4rem;
+} 
+
+main #dashboard .main-dashboard #weather .weather-right{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* background-color: red; */
+    gap: 4rem;
+}
+
+main #dashboard .main-dashboard #weather .weather-right .weather-right1{
+    display: flex;
+    flex-direction: column;
+}
+
+main #dashboard .main-dashboard #weather .weather-right .weather-right1 h2{
+    font-size: 4rem;
+}
+
+main #dashboard .main-dashboard #weather .weather-right .weather-right2 h3{
+    font-size: 2rem;
+}
+
+main #dashboard .main-dashboard #featuresIcon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem;
+    background-color: #9a9b9b85;
+    border: 1px solid #cecece;
+    border-radius: 1rem;
+}
+
+main #dashboard .main-dashboard #featuresIcon div{
+    height: 13rem;
+    width: 13rem;
+    /* background-color: red; */
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+}
+
+main #dashboard .main-dashboard #featuresIcon div img,
+main #dashboard .main-dashboard #featuresIcon div video{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+main #dashboard .main-dashboard #featuresIcon div video{
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+main #dashboard .main-dashboard #featuresIcon div:hover video{
+    opacity: 1;
+}
+
+main #dashboard .main-dashboard #featuresIcon div:hover{
+    border: 1px solid black;
+}
+
+main #dashboard #background{
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    z-index: -10;
+    position: absolute;
+}
+
+main #dashboard #background img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+main #dashboard #background #second{
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+main #dashboard .main-dashboard:hover + #background #second{
+    opacity: 1;
+}
+
+main #dashboard .main-dashboard:hover{
+    cursor: pointer;
+}
+
+
+/* *********************** todo-section ************************* */
+
+main #todo-section{
+    height: 100%;
+    width: 100%;
+    padding: 3rem;
+    display: none;      /* flex */
+    flex-direction: column;
+    gap: 3rem;
+}
+
+main #todo-section .todo-head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main #todo-section .todo-head h1{
+    font-size: 5rem;
+}
+
+#close{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.8rem;
+    border-radius: 1rem;
+    background-color: #9A9B9B;
+    cursor: pointer;
+}
+
+#close i{
+    font-size: 2.2rem;
+    color: white;
+}
+
+main #todo-section .todo-main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80%;
+    width: 100%;
+}
+
+main #todo-section .todo-main .todo-input{
+    width: 34%;
+    height: 100%;
+    background-color: #9A9B9B;
+    border-radius: 2rem;
+    padding: 3rem;
+}
+
+main #todo-section .todo-main .todo-input #todo-form{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+main #todo-section .todo-main .todo-input #todo-form input,
+main #todo-section .todo-main .todo-input #todo-form textarea{
+    border: none;
+    outline: none;
+    background-color: black;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    border-radius: 1rem;
+}
+
+main #todo-section .todo-main .todo-show{
+    width: 64%;
+    height: 100%;
+    background-color: #9A9B9B;
+    border-radius: 2rem;
+    overflow-y: auto;
+}
+
+main #todo-section .todo-main .todo-input #todo-form div{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+main #todo-section .todo-main .todo-input #todo-form div input[type="checkbox"]{
+    height: 2rem;
+    width: 2rem;
+    cursor: pointer;
+}
+
+main #todo-section .todo-main .todo-input #todo-form div p{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+main #todo-section .todo-main .todo-input #todo-form button{
+    padding: 1rem 0;
+    width: 100%;
+    font-size: 2rem;
+    background-color: #424242;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+main #todo-section .todo-main .todo-show{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem;
+}
+
+main #todo-section .todo-main .todo-show .task-data{
+    width: 100%;
+    background-color: black;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 3rem;
+    gap: 1rem;
+}
+
+main #todo-section .todo-main .todo-show .task-data .task-data1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main #todo-section .todo-main .todo-show .task-data .task-data1 h1{
+    color: white;
+    font-size: 2.5rem;
+}
+
+main #todo-section .todo-main .todo-show .task-data .task-data1 h1 span{
+    font-size: 1.2rem;
+    padding: 0.2rem;
+    background-color: yellow;
+    color: black;
+    border-radius: 0.6rem;
+}
+
+main #todo-section .todo-main .todo-show .task-data .task-data1 button{
+    border: 1px solid rgb(255, 255, 255);
+    background-color: #BFC6CC;
+    color: black;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    outline: none;
+    font-weight: 600;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+main #todo-section .todo-main .todo-show .task-data .task-data2{
+    width: 100%;
+}
+
+main #todo-section .todo-main .todo-show .task-data .task-data2 p{
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* ******************** dailyplan section ***************** */
+
+main #dailyplan-section{
+    height: 100%;
+    width: 100%;
+    display: none;      /* flex */
+    flex-direction: column;
+    gap: 3rem;
+    padding: 3rem;
+}
+
+main #dailyplan-section .dailyplan-heading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main #dailyplan-section .dailyplan-heading h1{
+    font-size: 5rem;
+}
+
+main #dailyplan-section .dailyplan-time{
+    width: 100%;
+    height: 85%;
+    background-color: #9A9B9B;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    row-gap: 2rem;
+    border: 4px solid black;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+main #dailyplan-section .dailyplan-time div{
+    width: 49%;
+    height: fit-content;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+main #dailyplan-section .dailyplan-time div h2{
+    font-size: 2rem;
+}
+
+main #dailyplan-section .dailyplan-time div input{
+    border: none;
+    outline: none;
+    font-size: 3rem;
+    padding: 0 3rem;
+    border-radius: 1rem;
+}
+
+main #dailyplan-section .dailyplan-time div #plan-text{
+    display: none;
+    font-size: 3rem;
+    padding: 0 3rem;
+}
+
+main #dailyplan-section .dailyplan-time div .dailyplan-btns{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    height: fit-content;
+    padding: 0;
+}
+
+main #dailyplan-section .dailyplan-time div .dailyplan-btns button{
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    border: none;
+    outline: none;
+    background-color: #9A9B9B;
+    border-radius: 1rem;
+    width: fit-content;
+    cursor: pointer;
+}
+
+/* ********************** motivation section ******************** */
+
+main #motivation-section{
+    height: 100%;
+    width: 100%;
+    display: none;      /* flex */
+    flex-direction: column;
+    padding: 3rem;
+}
+
+main #motivation-section .motivation-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main #motivation-section .motivation-part{
+    height: 85%;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+main #motivation-section .motivation-part .motivation-box{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: #424242;
+    border-radius: 1.5rem;
+    border: 4px solid #9A9B9B;
+    width: 100%;
+    gap: 2rem;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-head .moti-head{
+    padding: 1.5rem;
+    background-color: #9A9B9B;
+    border-radius: 1rem;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-head .moti-head h1{
+    font-size: 2rem;
+    color: black;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-head .moti-icom{
+    height: 6rem;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-head .moti-icom img{
+    height: 100%;
+    background-size: cover;
+    opacity: 0.6;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-line #main-motivation-line{
+    font-size: 3rem;
+    color: #E5E5E5;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-author{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-author .author-box{
+    padding: 1rem;
+    background-color: #9A9B9B;
+    border-radius: 1rem;
+}
+
+main #motivation-section .motivation-part .motivation-box .motivation-author .author-box #author-name{
+    font-size: 1.7rem;
+    color: black;
+}
+
+/* ***************** pomodoro section *************** */
+
+main #pomodoro-section{
+    height: 100%;
+    width: 100%;
+    display: none;      /* flex */
+    flex-direction: column;
+    padding: 3rem;
+}
+
+main #pomodoro-section .pomodoro-head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main #pomodoro-section .pomodoro-head h1{
+    font-size: 3rem;
+}
+
+main #pomodoro-section .pomodoro-part{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main #pomodoro-section .pomodoro-part .pomodoro-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10rem;
+}
+
+main #pomodoro-section .pomodoro-part .pomodoro-box .pomodoro-heading{
+    background-color: #BFC6CC;
+    padding: 2rem 3rem;
+    border-radius: 1rem;
+}
+
+main #pomodoro-section .pomodoro-part .pomodoro-box .pomodoro-heading h1{
+    font-size: 3rem;
+}
+
+main #pomodoro-section .pomodoro-part .pomodoro-box .pomodoro-time{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main #pomodoro-section .pomodoro-part .pomodoro-box .pomodoro-time .pomodoro-time-25 #pomodoro-min{
+    font-size: 12rem;
+}
+
+main #pomodoro-section .pomodoro-part .pomodoro-box .pomodoro-time .pomodoro-time-btn{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+main #pomodoro-section .pomodoro-part .pomodoro-box .pomodoro-time .pomodoro-time-btn button{
+    padding: 1rem 3rem;
+    font-size: 2rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: #9A9B9B;
+    border-radius: 1rem;
+    font-weight: 600;
+}
+
+/* **************** goals section ***************** */
+
+main #goals-section{
+    height: 100%;
+    width: 100%;
+    padding: 3rem;
+    display: none;      /* flex */
+    flex-direction: column;
+    gap: 3rem;
+}
+
+main #goals-section .goals-head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main #goals-section .goals-head h1{
+    font-size: 5rem;
+}
+
+#close{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.8rem;
+    border-radius: 1rem;
+    background-color: #9A9B9B;
+    cursor: pointer;
+}
+
+#close i{
+    font-size: 2.2rem;
+    color: white;
+}
+
+main #goals-section .goals-main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80%;
+    width: 100%;
+}
+
+main #goals-section .goals-main .goals-input{
+    width: 34%;
+    height: 100%;
+    background-color: #9A9B9B;
+    border-radius: 2rem;
+    padding: 3rem;
+}
+
+main #goals-section .goals-main .goals-input #goals-form{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+main #goals-section .goals-main .goals-input #goals-form input,
+main #goals-section .goals-main .goals-input #goals-form textarea{
+    border: none;
+    outline: none;
+    background-color: black;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    border-radius: 1rem;
+}
+
+main #goals-section .goals-main .goals-show{
+    width: 64%;
+    height: 100%;
+    background-color: #9A9B9B;
+    border-radius: 2rem;
+    overflow-y: auto;
+}
+
+main #goals-section .goals-main .goals-input #goals-form div{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+main #goals-section .goals-main .goals-input #goals-form div input[type="checkbox"]{
+    height: 2rem;
+    width: 2rem;
+    cursor: pointer;
+}
+
+main #goals-section .goals-main .goals-input #goals-form div p{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+main #goals-section .goals-main .goals-input #goals-form button{
+    padding: 1rem 0;
+    width: 100%;
+    font-size: 2rem;
+    background-color: #424242;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+main #goals-section .goals-main .goals-show{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem;
+}
+
+main #goals-section .goals-main .goals-show .goals-data{
+    width: 100%;
+    background-color: black;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 3rem;
+    gap: 1rem;
+}
+
+main #goals-section .goals-main .goals-show .goals-data .goals-data1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main #goals-section .goals-main .goals-show .goals-data .goals-data1 h1{
+    color: white;
+    font-size: 2.5rem;
+}
+
+main #goals-section .goals-main .goals-show .goals-data .goals-data1 h1 span{
+    font-size: 1.2rem;
+    padding: 0.2rem;
+    background-color: yellow;
+    color: black;
+    border-radius: 0.6rem;
+}
+
+main #goals-section .goals-main .goals-show .goals-data .goals-data1 button{
+    border: 1px solid rgb(255, 255, 255);
+    background-color: #BFC6CC;
+    padding: 0.5rem;
+    outline: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+main #goals-section .goals-main .goals-show .goals-data .goals-data1 button i{
+    color: black;
+    font-size: 1rem;
+}
+
+main #goals-section .goals-main .goals-show .goals-data .goals-data2{
+    width: 100%;
+}
+
+main #goals-section .goals-main .goals-show .goals-data .goals-data2 p{
+    color: white;
+    font-size: 1.5rem;
+}
+
+
+
+
+
+
+::-webkit-scrollbar{
+    display: none;
+}

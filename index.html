@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+    <title>Productivity Dashboard</title>
+</head>
+<body>
+    <main>
+        <div id="dashboard">
+            <nav>
+                <div><h1>Productivity Dashboard</h1></div>
+                <div id="mode-icon"><i class="ri-sun-fill"></i></div>
+            </nav>
+
+            <div class="main-dashboard">
+                <div id="weather">
+                    <div class="weather-left">
+                        <div class="weather-left1">
+                            <h3 id="date"></h3>
+                            <h1 id="day"></h1>
+                        </div>
+                        <div class="weather-left2">
+                            <h3 id="city"></h3>
+                        </div>
+                    </div>
+                    <div class="weather-right">
+                        <div class="weather-right1">
+                            <h2 id="temp_c"></h2>
+                            <h2 id="condition"></h2>
+                        </div>
+                        <div class="weather-right2">
+                            <h3 id="Heat_Index"></h3>
+                            <h3 id="Humidity"></h3>
+                            <h3 id="Wind"></h3>
+                        </div>
+                    </div>
+                </div>
+                <div id="featuresIcon">
+                    <div id="todo-feature">
+                        <img src="images/todo-light.avif" alt="">
+                        <video src="Videos/todo-video.mp4" muted loop autoplay></video>
+                    </div>
+                    <div id="dailyplan-feature">
+                        <img src="images/daily-planLight.jpg" alt="">
+                        <video src="Videos/daily-plan.mp4" muted loop autoplay></video>
+                    </div>
+                    <div id="motivation-feature">
+                        <img src="images/moti-light.jpg" alt="">
+                        <video src="Videos/motivate.mp4" muted loop autoplay></video>
+                    </div>
+                    <div id="pomodoro-feature">
+                        <img src="images/pomolight.jpeg" alt="">
+                        <video src="Videos/pomo.mp4" muted loop autoplay></video>
+                    </div>
+                    <div id="goal-feature">
+                        <img src="images/goalsLight.avif" alt="">
+                        <video src="Videos/goals.mp4" muted loop autoplay></video>
+                    </div>
+                </div>
+            </div>
+
+            <div id="background">
+                <img id="first" src="images/sunriseimg.jpg" alt="">
+                <img id="second" src="images/sunR.gif" alt="">
+            </div>
+        </div>
+
+        <div id="todo-section">
+            <div class="todo-head">
+                <h1>Your Personalised task List</h1>
+                <div id="close"><i class="ri-close-large-line"></i></div>
+            </div>
+            <div class="todo-main">
+                <div class="todo-input">
+                    <form id="todo-form" action="">
+                        <input type="text" name="" id="task-name" placeholder="Enter Task" required>
+                        <textarea rows="10" name="" id="task-dis" placeholder="Enter Details" required></textarea>
+                        <div class="todo-imp"> <input type="checkbox" name="" id="task-checkbox"> <p>Marks as Important!</p> </div>
+                        <button>Add Task</button>
+                    </form>
+                </div>
+                <div class="todo-show">
+
+                </div>
+            </div>
+        </div>
+
+        <div id="dailyplan-section">
+            <div class="dailyplan-heading">
+                <h1>Plan your Day to be more Productivity</h1>
+                <div id="close"><i class="ri-close-large-line"></i></div>
+            </div>
+            <div class="dailyplan-time">
+
+                <div>
+                    <h2>6:00 - 7:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>7:00 - 8:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>8:00 - 9:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>7:00 - 10:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>10:00 - 11:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>11:00 - 12:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>12:00 - 13:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>13:00 - 14:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>14:00 - 15:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>15:00 - 16:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>16:00 - 17:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>17:00 - 18:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>18:00 - 19:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>19:00 - 20:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>20:00 - 21:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>21:00 - 22:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>22:00 - 23:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>23:00 - 24:00</h2>
+                    <input type="text" placeholder="...">
+                    <h1 id="plan-text" style="display:none"></h1>
+                    <div class="dailyplan-btns">
+                        <button id="dailyplan-save">Save</button>
+                        <button id="dailyplan-edit">Edit</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="motivation-section">
+            <div class="motivation-top">
+                <div></div>
+                <div id="close"><i class="ri-close-large-line"></i></div>
+            </div>
+            <div class="motivation-part">
+                <div class="motivation-box">
+                    <div class="motivation-head">
+                        <div class="moti-head"><h1>Quote of the Day</h1></div>
+                        <div class="moti-icom"><img src="images/icons8-get-quote-100.png" alt=""></div>
+                    </div>
+                    <div class="motivation-line">
+                        <h1 id="main-motivation-line"></h1>
+                    </div>
+                    <div class="motivation-author">
+                        <div></div>
+                        <div class="author-box"><h2 id="author-name"></h2></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="pomodoro-section">
+            <div class="pomodoro-head">
+                <h1>Study with me!</h1>
+                <div id="close"><i class="ri-close-large-line"></i></div>
+            </div>
+            <div class="pomodoro-part">
+                <div class="pomodoro-box">
+                    <div class="pomodoro-heading"><h1>work session</h1></div>
+                    <div class="pomodoro-time">
+                        <div class="pomodoro-time-25">
+                            <h1 id="pomodoro-min">25:00</h1>
+                        </div>
+                        <div class="pomodoro-time-btn">
+                            <button id="time-start">Start</button>
+                            <button id="time-pause">Pause</button>
+                            <button id="time-reset">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="goals-section">
+            <div class="goals-head">
+                <h1>Goals</h1>
+                <div id="close"><i class="ri-close-large-line"></i></div>
+            </div>
+            <div class="goals-main">
+                <div class="goals-input">
+                    <form id="goals-form" action="">
+                        <input type="text" name="" id="goals-name" placeholder="Enter Goals">
+                        <textarea rows="10" name="" id="goals-dis" placeholder="Enter Your Goals Details"></textarea>
+                        <button>Add Goals</button>
+                    </form>
+                </div>
+                <div class="goals-show">
+
+                    <!-- <div class="goals-data">
+                        <div class="goals-data1">
+                            <h1>Goal 1</h1>
+                            <button id="goals-del-btn"><i class="ri-close-large-line"></i></button>
+                        </div>
+                        <div class="goals-data2">
+                            <p>This is my Goal 1</p>
+                        </div>
+                    </div> -->
+                    
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
