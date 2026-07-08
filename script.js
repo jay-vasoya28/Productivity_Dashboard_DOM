@@ -380,7 +380,6 @@ function changeTheme(){
     let modeIconTag = modeIcon.querySelector("i");
     let body = document.body;
 
-    // JS se hi theme ka CSS inject kar rahe hain (CSS/HTML file me kuch nahi chhedna)
     let themeStyle = document.createElement("style");
     themeStyle.id = "theme-style";
     themeStyle.textContent = `
@@ -455,7 +454,6 @@ function changeTheme(){
         }
     }
 
-    // featuresIcon ke andar wali images ke light/dark src
     let featureImages = {
         "#todo-feature": { light: "images/todo-light.avif", dark: "images/todoDark.png" },
         "#dailyplan-feature": { light: "images/daily-planLight.jpg", dark: "images/daily-PlanDark.png" },
@@ -483,7 +481,6 @@ function changeTheme(){
         setFeatureImages(theme);
     }
 
-    // localStorage se pehle se saved theme uthao, warna default light
     let savedTheme = localStorage.getItem("theme") || "light";
     applyTheme(savedTheme);
 
